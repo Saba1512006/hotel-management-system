@@ -1,16 +1,16 @@
-# LuxuryStay Hospitality Hotel Management System
+# Hotel Management System
 
-LuxuryStay HMS is a production-style final-year Software Engineering project for a premium hotel brand. The project is built as a modern role-based MERN platform with a polished public website, operational dashboards, seeded demo data, and evaluator-ready workflows.
+Room booking, check-in, billing and housekeeping for a hotel, with a separate dashboard for each staff role. A study project for an imagined hotel brand, LuxuryStay.
 
-## Current Implementation Status
+![Public website](docs/images/home.jpg)
 
-The active implementation lives in:
+![Admin dashboard with sample data](docs/images/dashboard.jpg)
 
-- `client/` React + Vite JSX frontend
-- `server/` Express + JavaScript backend
-- `docs/` evaluator and developer documentation
+## Folders
 
-This repository is intentionally kept to one active frontend and one active backend so the structure remains clean for evaluation.
+- `client/` React and Vite frontend
+- `server/` Express backend
+- `docs/` architecture, roles and demo guide
 
 ## Tech Stack
 
@@ -19,9 +19,9 @@ This repository is intentionally kept to one active frontend and one active back
 - Security: JWT access tokens, refresh sessions, Helmet, CORS, rate limiting, Mongo sanitization
 - Quality: Zod validation, Pino logging, Swagger docs, Vitest
 
-## Working Roles
+## Demo accounts
 
-Seeded demo accounts are available for:
+Created by the seed script, for local use only:
 
 - `superadmin@luxurystay.com / Password123!`
 - `admin@luxurystay.com / Password123!`
@@ -109,9 +109,7 @@ npm run lint:client
 npm run build:client
 ```
 
-## Demo Walkthrough
-
-Recommended evaluator order:
+## Demo walkthrough
 
 1. Public website room browsing and guest registration
 2. Guest login, reservation visibility, service requests, feedback, notifications
@@ -128,8 +126,13 @@ Recommended evaluator order:
 - [Role Matrix](./docs/ROLE_PERMISSION_MATRIX.md)
 - [Roadmap](./docs/PROJECT_ROADMAP.md)
 
-## Current Residual Improvement Items
+## Still to do
 
 - deeper CRUD forms for admin operational modules
 - broader automated test coverage for integration and e2e flows
 - richer invoice PDF/download experience
+
+## More
+
+The project with pictures: [sabasolves.com/projects/hotel-management-system](https://sabasolves.com/projects/hotel-management-system/)  
+Other work and contact: [sabasolves.com](https://sabasolves.com)
