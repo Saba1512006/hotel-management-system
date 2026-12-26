@@ -131,8 +131,3 @@ npm run build:client
 - deeper CRUD forms for admin operational modules
 - broader automated test coverage for integration and e2e flows
 - richer invoice PDF/download experience
-
-## More
-
-The project with pictures: [sabasolves.com/projects/hotel-management-system](https://sabasolves.com/projects/hotel-management-system/)  
-Other work and contact: [sabasolves.com](https://sabasolves.com)
